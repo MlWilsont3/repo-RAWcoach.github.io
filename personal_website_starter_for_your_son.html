@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>TRAINER NAME — Personal Training & Coaching</title>
+  <meta name="description" content="Personal training website for YOUR NAME. Book sessions, learn about training programs, and get started on your fitness journey." />
+  <style>
+    :root{
+      --bg: #ffffff; --text:#0f172a; --muted:#475569; --accent:#16a34a; --card:#f8fafc; --border:#e2e8f0;
+    }
+    @media (prefers-color-scheme: dark){
+      :root{ --bg:#0b1220; --text:#e5e7eb; --muted:#94a3b8; --accent:#22c55e; --card:#0f172a; --border:#1f2937; }
+    }
+    *{box-sizing:border-box}
+    html,body{margin:0;padding:0;background:var(--bg);color:var(--text);font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, "Apple Color Emoji","Segoe UI Emoji";}
+    a{color:var(--accent);text-decoration:none}
+    a:hover{text-decoration:underline}
+    .container{max-width:1000px;margin:0 auto;padding:24px}
+    header{position:sticky;top:0;backdrop-filter:saturate(180%) blur(8px);background:color-mix(in oklab, var(--bg), transparent 20%);border-bottom:1px solid var(--border)}
+    .nav{display:flex;align-items:center;justify-content:space-between;gap:16px}
+    .brand{font-weight:800;letter-spacing:.3px}
+    .nav a{padding:10px 12px;border-radius:10px}
+    .nav a.active, .nav a:hover{background:color-mix(in oklab, var(--accent), transparent 88%)}
+    .hero{display:grid;grid-template-columns:1.1fr .9fr;gap:28px;align-items:center;padding-block:48px;border-bottom:1px solid var(--border)}
+    @media (max-width:800px){.hero{grid-template-columns:1fr}}
+    h1{font-size:44px;line-height:1.1;margin:10px 0 16px}
+    p{color:var(--muted);line-height:1.7}
+    .btn{display:inline-flex;align-items:center;gap:8px;padding:10px 14px;border-radius:12px;border:1px solid var(--border);background:var(--card);font-weight:600}
+    .btn.primary{background:var(--accent);border-color:var(--accent);color:white}
+    footer{margin-top:48px;padding:32px 0;border-top:1px solid var(--border);color:var(--muted)}
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container nav">
+      <a class="brand" href="#home">TRAINER NAME</a>
+      <nav class="row" aria-label="Primary">
+        <a href="#services" class="active">Services</a>
+        <a href="#about">About</a>
+        <a href="#book">Book</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="home" class="container">
+    <section class="hero">
+      <div>
+        <span class="tag">1:1 & Small‑Group Training</span>
+        <h1>Hi, I’m <span style="text-decoration:underline wavy color-mix(in oklab, var(--accent), transparent 60%)">TRAINER NAME</span> — a certified personal trainer helping busy people get stronger, move better, and feel amazing.</h1>
+        <p>I offer customized strength and conditioning programs, clear nutrition guidance, and accountability that fits real life. Train in-person (your gym/home) or virtually. New clients start with a free 15‑minute consult.</p>
+        <div class="row" style="margin-top:14px">
+          <a class="btn primary" href="#book">Book a Session</a>
+          <a class="btn" href="#services">See programs</a>
+        </div>
+        <div class="kpis">
+          <div class="kpi">📍 City, State</div>
+          <div class="kpi">🏋️‍♂️ Certified CPT (NASM/ACE)</div>
+          <div class="kpi">🖥️ In‑person & Virtual</div>
+        </div>
+      </div>
+      <div class="card">
+        <h2 class="sr-only">Quick links</h2>
+        <div class="grid grid-2">
+          <a class="btn" href="https://instagram.com/" target="_blank" rel="noopener">Instagram →</a>
+          <a class="btn" href="mailto:you@example.com">Email →</a>
+          <a class="btn" href="#book">Free Consult →</a>
+          <a class="btn" href="#services">Pricing →</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="services">
+      <h2 class="section-title">Programs & Services</h2>
+      <p class="mono">Choose what fits your goals. All plans include weekly check‑ins and progress tracking.</p>
+      <div class="grid grid-3">
+        <article class="project card">
+          <img alt="1:1 Personal Training" src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='1200' height='800'><rect width='100%' height='100%' fill='%239aa3af'/><text x='50%' y='50%' dominant-baseline='middle' text-anchor='middle' font-size='42' fill='white'>1:1 Training</text></svg>">
+          <h3 style="margin:12px 0 6px">1:1 Personal Training</h3>
+          <p>Personalized 60‑minute sessions tailored to your body, schedule, and space. Technique‑first, results‑driven.</p>
+          <div class="skills"><span class="pill">Strength</span><span class="pill">Mobility</span><span class="pill">Fat Loss</span></div>
+          <div class="row" style="margin-top:10px"><a class="btn primary" href="#book">Book now</a></div>
+        </article>
+        <article class="project card">
+          <img alt="Small Group Training" src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='1200' height='800'><rect width='100%' height='100%' fill='%239aa3af'/><text x='50%' y='50%' dominant-baseline='middle' text-anchor='middle' font-size='42' fill='white'>Small Group</text></svg>">
+          <h3 style="margin:12px 0 6px">Small‑Group (2–4)</h3>
+          <p>Train with a friend for extra motivation and value. Same coaching quality, shared energy.</p>
+          <div class="skills"><span class="pill">Accountability</span><span class="pill">Fun</span></div>
+          <div class="row" style="margin-top:10px"><a class="btn" href="#book">Check times</a></div>
+        </article>
+        <article class="project card">
+          <img alt="Online Coaching" src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='1200' height='800'><rect width='100%' height='100%' fill='%239aa3af'/><text x='50%' y='50%' dominant-baseline='middle' text-anchor='middle' font-size='42' fill='white'>Online</text></svg>">
+          <h3 style="margin:12px 0 6px">Online Coaching</h3>
+          <p>App‑based programming + weekly video check‑ins. Form reviews and adjustments as you progress.</p>
+          <div class="skills"><span class="pill">App Program</span><span class="pill">Nutrition</span></div>
+          <div class="row" style="margin-top:10px"><a class="btn" href="#book">Start consult</a></div>
+        </article>
+      </div>
+
+      <h3 class="section-title">Sample Packages</h3>
+      <div class="grid grid-3">
+        <div class="card"><h4 style="margin:0 0 6px">Kickstart (4 weeks)</h4><p>1 session/week + plan + check‑ins.</p><p class="mono">Great for getting moving again.</p></div>
+        <div class="card"><h4 style="margin:0 0 6px">Momentum (8 weeks)</h4><p>2 sessions/week + habit coaching.</p><p class="mono">Best balance of coaching + reps.</p></div>
+        <div class="card"><h4 style="margin:0 0 6px">Transform (12 weeks)</h4><p>3 sessions/week + nutrition guidance.</p><p class="mono">For major goals & timelines.</p></div>
+      </div>
+    </section>
+
+    <section id="book">
+      <h2 class="section-title">Book a Session</h2>
+      <div class="card">
+        <p>Pick a time that works for you. New here? Start with a free 15‑minute consultation.</p>
+        <div class="grid">
+          <div class="card" style="padding:0">
+            <!-- Replace the URL below with his Calendly scheduling link -->
+            <div class="calendly-inline-widget" data-url="https://calendly.com/YOUR-CALENDLY-USERNAME/15min" style="min-width:320px;height:800px"></div>
+          </div>
+        </div>
+        <script type="text/javascript" src="https://assets.calendly.com/assets/external/widget.js" async></script>
+        <p class="mono">No Calendly yet? He can create a free account at calendly.com and paste the link above. Alternatives: Acuity/Squarespace Scheduling, Setmore, or a Google Form.</p>
+      </div>
+    </section>
+
+    <section id="about">
+      <h2 class="section-title">About</h2>
+      <div class="grid grid-2">
+        <div class="card">
+          <p>I'm TRAINER NAME, a certified personal trainer specializing in strength, mobility, and sustainable fat loss. I coach clients of all levels—from beginners learning form to athletes chasing PRs. I believe in simple habits, progressive training, and celebrating small wins.</p>
+          <ul>
+            <li>🏋️‍♂️ Certifications: CPT (NASM/ACE), CPR/AED</li>
+            <li>📍 Available for in‑home, gym, or park sessions in City, State</li>
+            <li>🖥️ Virtual coaching available worldwide</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3 style="margin-top:0">Client Wins</h3>
+          <ul>
+            <li>“Added 20 lbs to my deadlift and no more back pain.”</li>
+            <li>“Down 2 clothing sizes without giving up foods I love.”</li>
+            <li>“I finally feel consistent and confident in the gym.”</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact">
+      <h2 class="section-title">Contact</h2>
+      <div class="grid grid-2">
+        <div class="card">
+          <p>Prefer email? Click here → <a href="mailto:you@example.com">you@example.com</a></p>
+          <p class="mono">Tip: For liability/waivers, link a Google Form or PDF before first session. For payments, consider Stripe, Square, or scheduling platforms with built‑in billing.</p>
+        </div>
+        <div class="card">
+          <form action="mailto:you@example.com" method="post" enctype="text/plain">
+            <label for="name">Name</label>
+            <input id="name" name="name" placeholder="Your name" required>
+            <label for="email">Email</label>
+            <input id="email" name="email" type="email" placeholder="you@example.com" required>
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="5" placeholder="Tell me about your goals" required></textarea>
+            <button class="btn primary" type="submit">Send</button>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <section aria-labelledby="faq-title">
+      <h2 id="faq-title" class="section-title">FAQ</h2>
+      <div class="grid">
+        <details class="card"><summary><strong>How do I schedule and pay?</strong></summary>
+          <p>Use the booking tool above to grab a time. Payment options can include card on file (via Stripe), invoice, or package bundles. Ask about new‑client promos.</p>
+        </details>
+        <details class="card"><summary><strong>Where do sessions happen?</strong></summary>
+          <p>Choose: your gym, home, a local park, or virtual via Zoom/FaceTime. I bring a plan and adapt to the space.</p>
+        </details>
+        <details class="card"><summary><strong>What’s your cancellation policy?</strong></summary>
+          <p>24‑hour notice to reschedule without charge. Late cancellations are billed as a session.</p>
+        </details>
+        <details class="card"><summary><strong>What should I bring?</strong></summary>
+          <p>Water, comfortable shoes, and any gear you prefer. I’ll handle programming and demonstrations.</p>
+        </details>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <div class="row" style="align-items:center;justify-content:space-between">
+        <small>© <span id="year"></span> TRAINER NAME</small>
+        <div class="row" role="group" aria-label="Social links">
+          <a class="pill" href="#" aria-label="Instagram">
+            <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 2C4.2 2 2 4.2 2 7v10c0 2.8 2.2 5 5 5h10c2.8 0 5-2.2 5-5V7c0-2.8-2.2-5-5-5H7zm0 2h10c1.7 0 3 1.3 3 3v10c0 1.7-1.3 3-3 3H7c-1.7 0-3-1.3-3-3V7c0-1.7 1.3-3 3-3zm5 2.5A5.5 5.5 0 1 0 17.5 12 5.5 5.5 0 0 0 12 6.5zm0 2A3.5 3.5 0 1 1 8.5 12 3.5 3.5 0 0 1 12 8.5zm5.8-2.3a1.2 1.2 0 1 0 0 2.4 1.2 1.2 0 0 0 0-2.4z"/></svg>
+          </a>
+          <a class="pill" href="#" aria-label="Email">
+            <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20 4H4a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V6a2 2 0 0 0-2-2zm0 2v.01L12 13 4 6.01V6h16zM4 18V8.24l7.4 6.17a1 1 0 0 0 1.2 0L20 8.24V18H4z"/></svg>
+          </a>
+        </div>
+      </div>
+    </div>
+    <script>
+      document.getElementById('year').textContent = new Date().getFullYear();
+    </script>
+  </footer>
+</body>
+</html>
